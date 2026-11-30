@@ -1,5 +1,4 @@
-# В app.py уже создаётся приложение Flask. После переноса настройки базы
-# в app.py этот файл можно оставить пустым.
+
 from flask import Flask
 from config import Config
 from flask_sqlalchemy import SQLAlchemy
