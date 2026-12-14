@@ -10,6 +10,9 @@ from flask_migrate import Migrate
 app = Flask(__name__)
 app.config.from_object(Config)
 db = SQLAlchemy(app)
+
+
+# начнем отсюда обновим полностью app.py
 migrate = Migrate(app, db)
 
 @app.route('/login', methods=['GET', 'POST'])
